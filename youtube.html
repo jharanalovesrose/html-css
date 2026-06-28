@@ -1,11 +1,21 @@
 <!DOCTYPE html>
 <html>
+
 <head>
     <title>Youtube Clone</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
     <style>
+        p {
+            font-family: Roboto, Arial;
+            margin-top: 0;
+            margin-bottom: 0;
+        }
+
         .thumbnail {
-            width: 300px;
-            display: block;
+            width: 100%;
         }
 
         .search-bar {
@@ -13,51 +23,188 @@
         }
 
         .video-title {
-            width: 300px;
+            margin-top: 0;
+            font-size: 14px;
+            font-weight: 500;
+            line-height: 20px;
+            margin-bottom: 12px;
         }
 
-        .video-preview {
-            width: 300px;
-            display: inline-block;
-            vertical-align: top;
-            margin-right: 15px;
+        .video-info-grid {
+            display: grid;
+            grid-template-columns: 50px 1fr;
+        }
+
+        .profile-picture {
+            width: 40px;
+            border-radius: 50px;
+        }
+
+        .thumbnail-row {
+            margin-bottom: 12px;
+        }
+
+        .video-author {
+            font-size: 14px;
+            color: rgb(96, 96, 96);
+            margin-bottom: 2px;
+        }
+
+        .video-stat {
+            font-size: 14px;
+            color: rgb(96, 96, 96);
+        }
+
+        .video-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            column-gap: 15px;
+            row-gap: 60px;
         }
     </style>
 </head>
+
 <body>
-    <input class="search-bar" type="text" placeholder="Search">
-    <div class="video-preview">
-        <div>
-            <img class="thumbnail" src="thumbnails/thumbnail1.avif">
+    <div class="header">
+        <div class="left-section"></div>
+        <div class="middle-section">
+            <input class="search-bar" type="text" placeholder="Search">
         </div>
-        <div>
-            <div>
-                <img src="thumbnails/profile1.jpg">
+        <div class="right-section"></div>
+        
+    </div>
+
+    <div class="video-grid">
+        <div class="video-preview">
+            <div class="thumbnail-row">
+                <img class="thumbnail" src="thumbnails/thumbnail1.avif">
             </div>
-            <div>
-                <p class="video-title">
-                    HTML & CSS Full Course - Beginner to Pro
-                </p>
-                <p class="video-author">
-                    SuperSimpleDev
-                </p>
-                <p class="video-stat">
-                    19M &#183; 4y ago
-                </p>
+            <div class="video-info-grid">
+                <div class="channel-picture1">
+                    <img class="profile-picture" src="thumbnails/profile1.jpg">
+                </div>
+                <div class="video-info1">
+                    <p class="video-title">
+                        HTML & CSS Full Course - Beginner to Pro
+                    </p>
+                    <p class="video-author">
+                        SuperSimpleDev
+                    </p>
+                    <p class="video-stat">
+                        19M &#183; 4y ago
+                    </p>
+                </div>
+            </div>
+        </div>
+        <div class="video-preview">
+            <div class="thumbnail-row">
+                <img class="thumbnail" src="thumbnails/thumbnail2.avif">
+            </div>
+            <div class="video-info-grid">
+                <div class="channel-picture1">
+                    <img class="profile-picture" src="thumbnails/profile2.jpg">
+                </div>
+                <div class="video-info1">
+                    <p class="video-title">
+                        The Voice Kids Season 5 - 2026 - Episode 04 | Blind Auditions
+                    </p>
+                    <p class="video-author">
+                        The Voice of Nepal
+                    </p>
+                    <p class="video-stat">
+                        285K &#183; 12h ago
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="video-preview">
+            <div class="thumbnail-row">
+                <img class="thumbnail" src="thumbnails/thumbnail3.webp">
+            </div>
+            <div class="video-info-grid">
+                <div class="channel-picture1">
+                    <img class="profile-picture" src="thumbnails/profile3.jpeg">
+                </div>
+                <div class="video-info1">
+                    <p class="video-title">
+                        HTML & CSS Full Course - Beginner to Pro
+                    </p>
+                    <p class="video-author">
+                        SuperSimpleDev
+                    </p>
+                    <p class="video-stat">
+                        19M &#183; 4y ago
+                    </p>
+                </div>
+            </div>
+        </div>
+        <div class="video-preview">
+            <div class="thumbnail-row">
+                <img class="thumbnail" src="thumbnails/thumbnail4.webp">
+            </div>
+            <div class="video-info-grid">
+                <div class="channel-picture1">
+                    <img class="profile-picture" src="thumbnails/profile4.jpeg">
+                </div>
+                <div class="video-info1">
+                    <p class="video-title">
+                        The Voice Kids Season 5 - 2026 - Episode 04 | Blind Auditions
+                    </p>
+                    <p class="video-author">
+                        The Voice of Nepal
+                    </p>
+                    <p class="video-stat">
+                        285K &#183; 12h ago
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="video-preview">
+            <div class="thumbnail-row">
+                <img class="thumbnail" src="thumbnails/thumbnail5.webp">
+            </div>
+            <div class="video-info-grid">
+                <div class="channel-picture1">
+                    <img class="profile-picture" src="thumbnails/profile5.jpeg">
+                </div>
+                <div class="video-info1">
+                    <p class="video-title">
+                        HTML & CSS Full Course - Beginner to Pro
+                    </p>
+                    <p class="video-author">
+                        SuperSimpleDev
+                    </p>
+                    <p class="video-stat">
+                        19M &#183; 4y ago
+                    </p>
+                </div>
+            </div>
+        </div>
+        <div class="video-preview">
+            <div class="thumbnail-row">
+                <img class="thumbnail" src="thumbnails/thumbnail6.webp">
+            </div>
+            <div class="video-info-grid">
+                <div class="channel-picture1">
+                    <img class="profile-picture" src="thumbnails/profile6.jpeg">
+                </div>
+                <div class="video-info1">
+                    <p class="video-title">
+                        The Voice Kids Season 5 - 2026 - Episode 04 | Blind Auditions
+                    </p>
+                    <p class="video-author">
+                        The Voice of Nepal
+                    </p>
+                    <p class="video-stat">
+                        285K &#183; 12h ago
+                    </p>
+                </div>
             </div>
         </div>
     </div>
-    <div class="video-preview">
-        <img class="thumbnail" src="thumbnails/thumbnail2.avif">
-        <p class="video-title">
-            The Voice Kids Season 5 - 2026 - Episode 04 | Blind Auditions
-        <p class="video-author">
-            The Voice of Nepal
-        </p>
-        <p class="video-stat">
-            285K &#183; 12h ago
-        </p>
-    </div>
+
 </body>
 
 </html>
